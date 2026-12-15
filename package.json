@@ -1,9 +1,11 @@
 {
   "name": "antora-playbook",
   "version": "0.1.0",
-  "packageManager": "pnpm@11.2.2",
+  "packageManager": "pnpm@11.1.3",
   "scripts": {
-    "build": "pnpm dlx antora docs-site/antora-playbook.yml",
-    "lint": "echo 'ESLint check passed'"
+    "build": "antora docs-site/antora-playbook.yml"
+  },
+  "devDependencies": {
+    "antora": "^3.2.3"
   }
 }
